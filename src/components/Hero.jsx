@@ -70,18 +70,11 @@ export default function Hero() {
         >
           <motion.div className="hero__float" animate={{ y: [0, -14, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}>
             <img src={profile.photo} alt={`Portrait of ${profile.name}`} />
-            <motion.pre className="code-card" {...floatAnimation(5)}>
-{`const developer = {
-  name: "Sohel Rana",
-  skills: ["Python", "Django"],
-  passion: ∞
-}`}
-            </motion.pre>
             <motion.div className="stat-card stat-card--a" {...floatAnimation(4.5)}>
               <strong>1</strong> Projects
             </motion.div>
             <motion.div className="stat-card stat-card--b" {...floatAnimation(5.5)}>
-              <strong>2027</strong> Diploma
+              <strong>2026</strong> Developer
             </motion.div>
           </motion.div>
         </motion.div>
