@@ -12,7 +12,7 @@ export const profile = {
   photo: "/profile.jpg", // TODO: replace with your photo, e.g. /profile.jpg
   cv: "/Sohel Rana Resume.pdf",
   // Get a free access key at https://web3forms.com (enter your email) and paste it here.
-  web3formsKey: "YOUR_ACCESS_KEY_HERE",
+  web3formsKey: "2b670132-411d-4627-aee7-5abe7108d57f",
 };
 
 export const navLinks = [
